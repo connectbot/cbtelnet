@@ -1,7 +1,4 @@
 {
-  "extends": [
-    "config:best-practices",
-  ],
   "packageRules": [
     {
       "description": "Keep release workflows on main to match Octo STS job_workflow_ref trust policies",
@@ -16,18 +13,6 @@
         "connectbot/actions/**"
       ],
       "enabled": false
-    },
-    {
-      "description": "Look up Vanniktech releases by implementation coordinates: Renovate skips Gradle plugin markers on Maven Central",
-      "matchManagers": ["gradle"],
-      "matchDatasources": ["maven"],
-      "matchDepNames": ["com.vanniktech.maven.publish"],
-      "overridePackageName": "com.vanniktech:gradle-maven-publish-plugin",
-      "registryUrls": ["https://repo.maven.apache.org/maven2"]
-    },
-    {
-      "matchPackageNames": ["connectbot/*", "kruton/*"],
-      "minimumReleaseAge": null
     },
   ],
 }
