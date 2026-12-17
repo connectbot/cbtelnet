@@ -130,7 +130,7 @@ actionlint
 
 Changes since v0.1.1.
 
-[Compare source versions](https://github.com/connectbot/cbtelnet/compare/v0.1.1...f391ea7da17a43b195dfbd2f3377d5afdf7050ca)
+[Compare source versions](https://github.com/connectbot/cbtelnet/compare/v0.1.1...e5d6d724c848134e15033553aa4ba32d016e225f)
 
 ### Telnet
 
@@ -148,5 +148,5 @@ Changes for library users since `0.1.1`.
 [0.1.1]: https://github.com/connectbot/cbtelnet/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/connectbot/cbtelnet/releases/tag/v0.1.0
 
-[View changelog](https://github.com/connectbot/cbtelnet/blob/f391ea7da17a43b195dfbd2f3377d5afdf7050ca/CHANGELOG.md)
+[View changelog](https://github.com/connectbot/cbtelnet/blob/e5d6d724c848134e15033553aa4ba32d016e225f/CHANGELOG.md)
 <!-- END DOCS API CHANGES -->
