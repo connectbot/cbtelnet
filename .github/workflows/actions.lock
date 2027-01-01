@@ -7,7 +7,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.3.0'
         - 'gradle/actions@v6.5.0'
-        - 'jdx/mise-action@v5.6.2'
+        - 'jdx/mise-action@v5.8.0'
     '.github/workflows/docs.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/configure-pages@v6.0.0'
@@ -73,8 +73,8 @@ dependencies:
         commit: 'sha1-e8fca55a592a1b6a1217db26eec54c8faaf5aceb'
         owner_id: 124156
         repo_id: 743626948
-    'jdx/mise-action@v5.6.2':
-        ref: 'v5.6.2'
-        commit: 'sha1-409a78585f16b1cb5a75497118d8054c35839b01'
+    'jdx/mise-action@v5.8.0':
+        ref: 'v5.8.0'
+        commit: 'sha1-52c224d3fd1306f28093070a2459b5ad26d3fcf7'
         owner_id: 216188
         repo_id: 738284564
